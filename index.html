@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio de desarrollo web con proyectos reales.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Portafolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#proyectos">Saltar al contenido</a>
+
+  <header class="nav">
+    <a href="#inicio" class="nav__logo" id="nav-logo">Portafolio</a>
+    <nav aria-label="Principal">
+      <ul class="nav__links">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="intro">
+      <div class="container intro__inner">
+        <p class="intro__eyebrow" data-aos="fade-up">Hola, soy</p>
+        <h1 class="intro__title" id="intro-name" data-aos="fade-up" data-aos-delay="100">Tu Nombre</h1>
+        <p class="intro__role" id="intro-role" data-aos="fade-up" data-aos-delay="200"></p>
+        <p class="intro__tagline" id="intro-tagline" data-aos="fade-up" data-aos-delay="300"></p>
+        <div class="intro__cta" data-aos="fade-up" data-aos-delay="400">
+          <a class="btn" href="#proyectos">Ver proyectos</a>
+          <a class="btn btn--ghost" href="#contacto">Contáctame</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="section">
+      <div class="container">
+        <h2 class="section__title" data-aos="fade-up">Sobre mí</h2>
+        <p class="about" id="about" data-aos="fade-up"></p>
+        <ul class="skills" id="skills" aria-label="Habilidades" data-aos="fade-up"></ul>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title" data-aos="fade-up">Proyectos</h2>
+        <p class="section__lead" data-aos="fade-up">Una selección de lo que he construido.</p>
+
+        <p id="status" class="status" role="status" aria-live="polite">Cargando proyectos...</p>
+        <div id="projects" class="projects"></div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <div class="container contact">
+        <h2 class="section__title" data-aos="fade-up">Contacto</h2>
+        <p class="section__lead" data-aos="fade-up">¿Tienes una idea o propuesta? Escríbeme.</p>
+        <div class="contact__links" id="contact-links" data-aos="fade-up"></div>      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> <span id="footer-name"></span>. Hecho con HTML, CSS y JavaScript.</p>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
